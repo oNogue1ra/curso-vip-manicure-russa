@@ -34,7 +34,7 @@ body {
     background-color: var(--fundo);
 }
 
-/* TOPO DO SITE */
+/*      TOPO DO SITE         */
 .topo {
     position: relative;
     display: flex;
@@ -45,14 +45,22 @@ body {
     background-color: var(--fundo);
 }
 
-/* LOGO */
-#logo {
-    color: var(--ameixa);
-    font-size: 1.5em;
-    font-weight: bold;
+/*       LOGO        */
+
+div#logo-header {
+    width: auto;
+    height: 100%;
 }
 
-/* BOTÃO HAMBÚRGUER */
+div#logo-header img {
+    width: 150px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/*      BOTÃO HAMBÚRGUER         */
+
 #burguer {
     display: block;
 }
@@ -955,17 +963,17 @@ div.resposta-faq > p {
     font-size: 14px;
 }
 
+
 /*      SEÇÃO CTA        */
 
 section#cta-final {
     background-image: url('../images/cta-mobile-fundo-750px.png');
     background-color: #eeb6d0;
     background-size: cover;
-    background-position: center 35%;
+    background-position: center;
     background-repeat: no-repeat;
 
     width: 100%;
-    min-height: 850px;
     padding: 30px 30px 30px 30px;
 
 }
@@ -973,7 +981,7 @@ section#cta-final {
 div#titulo-cta {
     width: 100%;
     height: auto;
-    /* min-height: 700px; */
+    min-height: 700px;
     padding: 30px 0px;
 }
 
@@ -995,7 +1003,7 @@ div#titulo-cta > h2 {
     font-weight: normal;
     line-height: 1;    
     font-size: 3em;
-    max-width: 500px;
+    max-width: 487px;
     margin: 20px 0px;
 
 
@@ -1030,7 +1038,7 @@ div#titulo-cta > a {
 
 
     width: fit-content;
-    max-width: 400px;
+    max-width: 350px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -1063,4 +1071,96 @@ div#titulo-cta > a > img {
     height: 45px;
     object-fit: contain;
     color: white;
+}
+
+/*        FOOTER        */
+
+footer#rodape {
+    background-color: #331529;
+    color: white;
+    width: 100%;
+    height: auto;
+    padding: 40px 25px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 35px;
+}
+
+
+/* LOGO */
+
+div#logo-rodape {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+div#logo-rodape > img {
+    width: 100%;
+    max-width: 80%;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* LINKS */
+
+div#links-rodape {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+div.grupo-links-rodape {
+    width: 100%;
+}
+
+div.grupo-links-rodape > h3 {
+    font-size: 1em;
+    margin-bottom: 15px;
+    color: #D6A0A0;
+}
+
+div.grupo-links-rodape > ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+div.grupo-links-rodape a {
+    color: #E8C9DA;
+    text-decoration: none;
+    font-size: 0.9em;
+}
+
+/* EFEITO HOVER DOS LINKS DO FOOTER */
+
+div.grupo-links-rodape a {
+    transition: color 0.3s ease;
+}
+
+div.grupo-links-rodape a:hover {
+    color: #FF94DB;
+}
+
+
+/* DIREITOS AUTORAIS */
+
+div#direitos-rodape {
+    width: 100%;
+    border-top: 1px solid #997D90;
+    padding-top: 20px;
+    text-align: center;
+}
+
+div#direitos-rodape > p {
+    color: #C9AFC0;
+    font-size: 0.75em;
 }
