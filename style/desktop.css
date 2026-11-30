@@ -109,3 +109,66 @@ button#botao-cursos {
     padding: 12px 0;
     white-space: nowrap;
 }
+
+/*       SECTION HERO      */
+
+
+div#titulos-hero {
+    width: 80%;
+    margin: 0px auto;
+}
+
+div#titulos-hero > h2 {
+    max-width: 500px;
+    color: var(--pink);
+    font-weight: 500;
+    font-size: 1.3em;
+    text-align: center;
+    margin: 10px auto 30px auto;
+}
+
+div#titulos-hero > h1 {
+    max-width: 650px;
+    text-align: center;
+    font-weight: 500;
+    font-size: 1.6em;
+    margin: 0px auto 40px auto;
+    color: var(--vinho);
+}
+
+div#titulos-hero > p {
+    max-width: 750px;
+    margin: 0px auto 40px auto;
+    font-size: 1.3em;
+    font-weight: 350;
+    color: var(--ameixa);
+}
+
+/*      BOTAO HERO          */
+
+div#botao-hero {
+    max-width: 800px;
+    width: 100%;
+    height: 44px;
+    margin: 20px auto;
+    
+}
+
+a#botao-hero {
+    background-color: var(--ameixa);
+    color: white;
+
+    text-decoration: none;
+    
+    margin: 20px auto;
+    cursor: pointer;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease,
+        background-color 0.25s ease;
+}
