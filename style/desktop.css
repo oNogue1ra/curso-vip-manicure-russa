@@ -143,37 +143,35 @@ div#titulos-hero {
 
  div#titulos-hero > h2 {
     font-weight: 500;
-    font-size: clamp(.9rem, 1.7vw, 1.7rem);
-    line-height: 1.1;
-    max-width: 650px;
+    font-size: clamp( 16px, 1.7vw, 1.7rem);
+    line-height: 2;
+    max-width: 80%;
 
     text-align: left;
     margin-bottom: 30px;
 }
 
 div#titulos-hero > h1 {
-    font-size: clamp(.9rem, 2.8vw, 2.8rem);
+    font-size: clamp(1.2rem, 3vw, 3rem);
     line-height: 1.1;
-    max-width: 650px;
+    max-width: 95%;
 
     text-align: left;
-
-    /* font-weight: 700;
-    font-size: 1.5em; */
 }
 
 div#titulos-hero > p {
     text-align: left;
-    max-width: 600px;
-    width: 100%;
+
+    font-size: clamp(.9rem, 1.8vw, 1.8rem);
+    line-height: 1.1;
+    max-width: 72%;
     padding: 0;
 }
 
 /*      BOTAO HERO          */
 
 div#botao-hero {
-    max-width: 800px;
-    width: 100%;
+    max-width: 90%;
     height: 44px;
     margin: 20px auto;
     
