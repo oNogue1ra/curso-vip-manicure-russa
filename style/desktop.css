@@ -110,38 +110,63 @@ button#botao-cursos {
     white-space: nowrap;
 }
 
-/*       SECTION HERO      */
+/* SECTION HERO */
 
+section#hero {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
 
-div#titulos-hero {
-    width: 80%;
-    margin: 0px auto;
+    min-height: 650px;
+    padding: 50px 6%;
+
+    background-color: #f8e8f3;
 }
 
-div#titulos-hero > h2 {
-    max-width: 500px;
-    color: var(--pink);
+
+/* TEXTOS */
+
+div#titulos-hero {
+    width: 50%;
+    height: auto;
+    margin: 0;
+    max-width: 700px;
+
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+ div#titulos-hero > h2 {
     font-weight: 500;
-    font-size: 1.3em;
-    text-align: center;
-    margin: 10px auto 30px auto;
+    font-size: clamp(.9rem, 1.7vw, 1.7rem);
+    line-height: 1.1;
+    max-width: 650px;
+
+    text-align: left;
+    margin-bottom: 30px;
 }
 
 div#titulos-hero > h1 {
+    font-size: clamp(.9rem, 2.8vw, 2.8rem);
+    line-height: 1.1;
     max-width: 650px;
-    text-align: center;
-    font-weight: 500;
-    font-size: 1.6em;
-    margin: 0px auto 40px auto;
-    color: var(--vinho);
+
+    text-align: left;
+
+    /* font-weight: 700;
+    font-size: 1.5em; */
 }
 
 div#titulos-hero > p {
-    max-width: 750px;
-    margin: 0px auto 40px auto;
-    font-size: 1.3em;
-    font-weight: 350;
-    color: var(--ameixa);
+    text-align: left;
+    max-width: 600px;
+    width: 100%;
+    padding: 0;
 }
 
 /*      BOTAO HERO          */
@@ -154,7 +179,7 @@ div#botao-hero {
     
 }
 
-a#botao-hero {
+a.botao-hero {
     background-color: var(--ameixa);
     color: white;
 
@@ -171,4 +196,28 @@ a#botao-hero {
         transform 0.25s ease,
         box-shadow 0.25s ease,
         background-color 0.25s ease;
+} */
+
+/*      IMG HERO         */
+
+div#img-hero {
+    width: 50%;
+    height: auto;
+}
+
+/* IMAGEM */
+
+div#img-hero {
+    width: 50%;
+    height: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div#img-hero > img {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    object-fit: contain;
 }
