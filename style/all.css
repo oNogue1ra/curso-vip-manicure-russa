@@ -187,7 +187,7 @@ button#botao-cursos {
 section#hero {
     width: 100%;
     height: auto;
-    background-color: #e6ddf3;
+    background-color: #f8e8f3;
 }
 
 div#titulos-hero {
@@ -208,16 +208,16 @@ div#titulos-hero > h1 {
     text-align: center;
     font-weight: 700;
     font-size: 1.5em;
-    margin-bottom: 40px;
     color: var(--vinho);
 }
 
 div#titulos-hero > p {
+    max-width: 80%;
     text-align: center;
     padding: 0px 10px;
     font-size: 17px;
     font-weight: 350;
-    margin-bottom: 40px;
+    margin: 40px auto;
     color: var(--ameixa);
 }
 
@@ -234,8 +234,9 @@ div#botao-hero {
 a#botao-hero {
     background-color: var(--ameixa);
     color: white;
-    /* width: 100%; */
+    width: 100%;
     height: 44px;
+    gap: 8px;
     text-decoration: none;
     
     margin: 0 auto;
@@ -258,6 +259,15 @@ a#botao-hero:hover {
     box-shadow: 0 6px 14px #33152930;
 }
 
+a#botao-hero span {
+    transition: transform 0.2s ease;
+    
+}
+
+a#botao-hero:hover span {
+    transform: translateX(4px);
+}
+
 /*          IMG HERO           */
 
 div#img-hero {
@@ -265,14 +275,9 @@ div#img-hero {
     margin: 0 auto;
 }
 
-img#img-heroM {
+div#img-hero img {
     display: block;
     width: 100%;
-    height: auto;
-}
-
-img#img-heroD {
-    display: none;
 }
 
 /*        SECTION CURSOS           */

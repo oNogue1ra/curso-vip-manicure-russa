@@ -117,12 +117,10 @@ section#hero {
     flex-direction: row-reverse;
     align-items: center;
     justify-content: space-between;
-    gap: 40px;
 
-    min-height: 650px;
-    padding: 50px 6%;
+    
+    padding: 50px 0px 0px 20px;
 
-    background-color: #f8e8f3;
 }
 
 
@@ -166,6 +164,7 @@ div#titulos-hero > p {
     line-height: 1.1;
     max-width: 72%;
     padding: 0;
+    margin: 40px 0;
 }
 
 /*      BOTAO HERO          */
@@ -173,21 +172,21 @@ div#titulos-hero > p {
 div#botao-hero {
     max-width: 90%;
     height: 44px;
+    margin: 0;
     
 }
 
-a#botao-he {
+a#botao-hero {
     background-color: var(--ameixa);
     color: white;
 
-    text-align: left;
+    text-align: center;
     text-decoration: none;
     
     cursor: pointer;
 
     display: flex;
-    justify-content: left;
-    align-items: center;
+    justify-content: center;
 
     transition:
         transform 0.25s ease,
@@ -212,9 +211,16 @@ div#img-hero {
     justify-content: center;
 }
 
-div#img-hero > img {
+div#img-hero picture {
     width: 100%;
-    max-width: 600px;
+    display: block;
+
+    
+}
+
+div#img-hero picture img {
+    width: 100%;
     height: auto;
+    display: block;
     object-fit: contain;
 }

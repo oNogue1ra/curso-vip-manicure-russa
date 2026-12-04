@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../style/all.css" media="all">
-    <link rel="stylesheet" href="../style/desktop.css" media="screen and (min-width: 850px)">
+    <link rel="stylesheet" href="../style/desktop.css" media="screen and (min-width: 848px)">
 
     <title>Clariana Nogueira | Cursos de Manicure</title>
 
@@ -67,14 +67,16 @@
                     Aprenda técnicas profissionais de manicure com acompanhamento individual, prática e orientação de quem tem experiência na área. 
                 </p>
                 <div id="botao-hero">
-                    <a id="botao-he" href="#cursos">
-                         QUERO CONHECER OS CURSOS<!--<span aria-hidden="true">→</span>     -->
+                    <a id="botao-hero" href="#cursos">
+                         QUERO CONHECER OS CURSOS<span aria-hidden="true">→</span>    
                     </a>
                 </div>
             </div>
             <div id="img-hero">
-                <img id="img-heroM" src="../images/prof-semfundo.png" alt="Clariana em seu ambiente de trabalho">
-                <img id="img-heroD" src="../images/profissional-2.jpeg" alt="Clariana em um retrato profissional">
+                <picture>
+                    <source media="(min-width: 850px)" srcset="../images/prof-herocortadas.png">
+                    <img src="../images/prof-semfundo.png" alt="Clariana Nogueira, professora de manicure">
+                </picture>
             </div>
         </section>
         <section id="cursos">
@@ -403,7 +405,7 @@
         function mudouTamanho() {
             fecharSubmenu();
 
-            if (window.innerWidth >=  850) {
+            if (window.innerWidth >=  848) {
                 menu.style.display = 'block';
                 burguer.style.display = 'none';
             } else {
