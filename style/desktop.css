@@ -141,7 +141,7 @@ div#titulos-hero {
 
  div#titulos-hero > h2 {
     font-weight: 500;
-    font-size: clamp( 16px, 1.7vw, 1.7rem);
+    font-size: clamp( 15px, 1.7vw, 1.7rem);
     line-height: 2;
     max-width: 86%;
 

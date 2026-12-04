@@ -296,22 +296,40 @@ div#titulo-cursos {
 }
 
 div#titulo-cursos > h2 {
-    margin-top: 40px;
-    color: #663F59;
+    color: var(--pink);
+
+    font-weight: 300;
+    font-size: clamp( 15px, 2.5vw, 1.2rem);
+    
     text-align: center;
+    margin-top: 40px;
 }
 
 div#titulo-cursos > p {
-    max-width: 450px;
+    font-family: 'Playfair Display', serif;
+
+    width: 90%;
+    max-width: 678px;
     margin: 12px auto 25px;
-    padding: 0 10px;
 
     text-align: center;
-    font-size: 0.9rem;
+    font-weight: 700;
+
+    font-size: clamp( 15px, 2.5vw, 1.5rem);
+    /* font-size: 1.5em; */
     line-height: 1.5;
 
     
-    color: var(--ameixa);
+    /* background: linear-gradient(
+        90deg,
+        #331529 50%,
+        #663F59 50%,
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent; */
 }
 
 
