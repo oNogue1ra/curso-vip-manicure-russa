@@ -152,7 +152,7 @@ div#titulos-hero {
 div#titulos-hero > h1 {
     font-size: clamp(1.2rem, 3vw, 3rem);
     line-height: 1.1;
-    max-width: 95%;
+    max-width: 94%;
 
     text-align: left;
 }
@@ -224,3 +224,35 @@ div#img-hero picture img {
     display: block;
     object-fit: contain;
 }
+
+/*        SECTION CURSOS           */
+
+section#cursos {
+
+}
+
+/*      TÍTULO SECTION CURSOS       */
+
+div#titulo-cursos {
+
+}
+
+div#titulo-cursos > h2 {
+    margin-top: 60px;
+}
+
+div#titulo-cursos > p {
+    max-width: none;
+    margin-bottom: 40px;
+}
+
+/*          CARDS DOS CURSOS           */
+
+div.card-curso {}
+
+div#card1 {
+    background-image: url(../images/curso-manicure-tradicional.png);
+    background-size: cover;
+}
+
+div.img-card {}
