@@ -308,28 +308,21 @@ div#titulo-cursos > h2 {
 div#titulo-cursos > p {
     font-family: 'Playfair Display', serif;
 
-    width: 90%;
+    width: 98%;
     max-width: 678px;
     margin: 12px auto 25px;
 
     text-align: center;
     font-weight: 700;
 
-    font-size: clamp( 15px, 2.5vw, 1.5rem);
-    /* font-size: 1.5em; */
+    font-size: clamp( 1.3em, 2.5vw, 2.5rem);
     line-height: 1.5;
 
-    
-    /* background: linear-gradient(
-        90deg,
-        #331529 50%,
-        #663F59 50%,
-    );
+    color: var(--vinho);
+}
 
-    -webkit-background-clip: text;
-    background-clip: text;
-    -webkit-text-fill-color: transparent;
-    color: transparent; */
+#destaque {
+    color: var(--ameixa);
 }
 
 
@@ -365,12 +358,14 @@ div.card-curso {
 
 div.img-card {
     width: 30%;
+    height: 90%;
     flex-shrink: 0;
 }
 
 div.img-card > img {
     display: block;
     width: 100%;
+    background-size: cover;
     height: auto;
     border-radius: 10px;
 }
