@@ -228,13 +228,12 @@ div#img-hero picture img {
 /*        SECTION CURSOS           */
 
 section#cursos {
-
+    flex-direction: row;
 }
 
 /*      TÍTULO SECTION CURSOS       */
 
 div#titulo-cursos {
-
 }
 
 div#titulo-cursos > h2 {
@@ -248,7 +247,10 @@ div#titulo-cursos > p {
 
 /*          CARDS DOS CURSOS           */
 
-div.card-curso {}
+div.card-curso {
+    width: 40%;
+    height: auto;
+}
 
 div#card1 {
     background-image: url(../images/curso-manicure-tradicional.png);
