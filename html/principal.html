@@ -11,7 +11,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="../style/all.css" media="all">
-    <link rel="stylesheet" href="../style/desktop.css" media="screen and (min-width: 850px)">
+    <link rel="stylesheet" href="../style/desktop.css" media="screen and (min-width: 900px)">
 
     <title>Clariana Nogueira | Cursos de Manicure</title>
 
@@ -84,44 +84,46 @@
                     <h2>CONHEÇA NOSSOS CURSOS</h2>
                     <p>Do primeiro passo ao aperfeiçoamento <span id="destaque">profissional,<br> encontre o curso ideal para sua jornada na beleza.</span></p>
                 </div>
-                <div class="card-curso">
-                    <div class="img-card" >
-                        <img src="../images/curso-manicure-tradicional.png" alt="exemplo de manicure tradicional">
+                <div id="galeria-curso">
+                    <div class="card-curso">
+                        <div class="img-card" >
+                            <img src="../images/curso-manicure-tradicional.png" alt="exemplo de manicure tradicional">
+                        </div>
+                        <div class="texto-curso">
+                            <h3>Manicure Tradicional</h3>
+                            <p>Do zero ao profissional, aprenda técnicas essenciais para encantar suas clientes.</p>
+                            <a href="#" class="botao-curso">Saiba mais <span aria-hidden="true">→</span></a>
+                        </div>
                     </div>
-                    <div class="texto-card">
-                        <h3>Manicure Tradicional</h3>
-                        <p>Do zero ao profissional, aprenda técnicas essenciais para encantar suas clientes.</p>
-                        <a href="#" class="botao-curso">Conhecer o curso <span aria-hidden="true">→</span></a>
+                    <div class="card-curso">
+                        <div class="img-card">
+                            <img src="../images/curso-manicure-russa.png" alt="exemplo de manicure russa">
+                        </div>
+                        <div class="texto-curso">
+                            <h3>Manicure Russa</h3>
+                            <p>Técnica moderna, acabamento impecável e maior durabilidade.</p>
+                            <a href="#" class="botao-curso">Saiba mais <span aria-hidden="true">→</span></a>
+                        </div>
                     </div>
-                </div>
-                <div class="card-curso">
-                    <div class="img-card">
-                        <img src="../images/curso-manicure-russa.png" alt="exemplo de manicure russa">
+                    <div class="card-curso">
+                        <div class="img-card">
+                            <img src="../images/curso-esmaltacao-gel.png" alt="exemplo de esmaltação em gel">
+                        </div>
+                        <div class="texto-curso">
+                            <h3>Esmaltação em Gel</h3>
+                            <p>Brilho intenso, longa duração e resultado profissional.</p>
+                            <a href="#" class="botao-curso">Saiba mais <span aria-hidden="true">→</span></a>
+                        </div>
                     </div>
-                    <div class="texto-card">
-                        <h3>Manicure Russa</h3>
-                        <p>Técnica moderna, acabamento impecável e maior durabilidade.</p>
-                        <a href="#" class="botao-curso botao-preenchido">Conhecer o curso <span aria-hidden="true">→</span></a>
-                    </div>
-                </div>
-                <div class="card-curso">
-                    <div class="img-card">
-                        <img src="../images/curso-esmaltacao-gel.png" alt="exemplo de esmaltação em gel">
-                    </div>
-                    <div class="texto-card">
-                        <h3>Esmaltação em Gel</h3>
-                        <p>Brilho intenso, longa duração e resultado profissional.</p>
-                        <a href="#" class="botao-curso">Conhecer o curso <span aria-hidden="true">→</span></a>
-                    </div>
-                </div>
-                <div class="card-curso">
-                    <div class="img-card">
-                        <img src="../images/curso-blindagem.png" alt="exemplo de blindagem">
-                    </div>
-                    <div class="texto-card">
-                        <h3>Blindagem</h3>
-                        <p>Fortaleça as unhas e ofereça um serviço ainda mais completo.</p>
-                        <a href="#" class="botao-curso">Conhecer o curso <span aria-hidden="true">→</span></a>
+                    <div class="card-curso">
+                        <div class="img-card">
+                            <img src="../images/curso-blindagem.png" alt="exemplo de blindagem">
+                        </div>
+                        <div class="texto-curso">
+                            <h3>Blindagem</h3>
+                            <p>Fortaleça as unhas e ofereça um serviço ainda mais completo.</p>
+                            <a href="#" class="botao-curso">Saiba mais <span aria-hidden="true">→</span></a>
+                        </div>
                     </div>
                 </div>
         </section>
@@ -405,7 +407,7 @@
         function mudouTamanho() {
             fecharSubmenu();
 
-            if (window.innerWidth >=  850) {
+            if (window.innerWidth >=  900) {
                 menu.style.display = 'block';
                 burguer.style.display = 'none';
             } else {

@@ -2,6 +2,7 @@
 
 /* CORES DO SITE */
 :root {
+    --rosa-choque: #7c3464;
     --pink: rgb(164, 14, 142);
     --rosa: #FF94DB;
     --lilas: #d3c5f4;
@@ -329,14 +330,22 @@ div#titulo-cursos > p {
 
 /*          CARDS DOS CURSOS           */
 
+div.galeria-curso {
+    width: 100%;
+    height: auto;
+}
+
+
 div.card-curso {
     display: flex;
-    align-items: center;
+    align-items: stretch;
     margin: 20px auto;
     gap: 10px;
 
     width: 90%;
-    height: auto;
+    height: 30%;
+
+    overflow: hidden;
 
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 
@@ -358,47 +367,53 @@ div.card-curso {
 
 div.img-card {
     width: 30%;
-    min-height: 100%;
     flex-shrink: 0;
+    overflow: hidden;
 }
 
 div.img-card > img {
-    /* display: block; */
+    display: block;
     width: 100%;
     height: 100%;
-    border-radius: 10px;
 
     object-fit: cover;
     object-position: center;
+    border-radius: 12px;
 }
 
 /* TIPOGRAFIA DOS CARDS */
 
-div.texto-card {
+div.texto-curso {
+    display: flex;
+    flex-direction: column;
     flex: 1;
     min-width: 0;
+
+    padding: 8px 10px 8px 0;
 }
 
-div.texto-card > h3 {
+div.texto-curso > h3 {
     font-family: 'Playfair Display', serif;
 
-    font-size: 1.2rem;
+    font-size: clamp( 1.2em, 2.5vw, 2.5rem);
     margin: 8px 0;
     color: var(--vinho);
 }
 
-div.texto-card > p {
-    font-size: 0.8rem;
-    line-height: 1.4;
+div.texto-curso > p {
+    flex: 1;
+    font-size: clamp( 0.9em, 2.5vw, 1.5rem);
+    line-height: 1.5;
+
     margin: 0;
     color: var(--ameixa);
 }
 
 /* botao opçao A */
 
-a.botao-curso {
+/* a.botao-curso {
     display: inline-flex;
-    margin: 5px 0;
+    margin-top: auto;
     padding: 8px 0px;
 
     font-weight: 550;
@@ -413,26 +428,47 @@ a.botao-curso > span {
     padding-left: 4px;
     transition: transform 0.2s ease;
 }
+
 a.botao-curso:hover {
     color: #eb70ca;
 }
+
 a.botao-curso:hover > span {   
-    /* color: #eb70ca; */
     transform: translateX(4px);
-}
+} */
 
 /* opção B */
 
 
-a.botao-curso.botao-preenchido {
+a.botao-curso {
+    margin-top: 10px;
+    margin-bottom: 10px;
+    /* margin-top: auto; */
+
+    font-weight: 550;
+    font-size: 0.85rem;
+    text-decoration: none;
+
     padding: 10px 12px;
     background-color: #663F59;
     color: #FFFFFF;
-    border-radius: 6px;
+    border-radius: 40px
 }
 
-a.botao-curso.botao-preenchido:hover {
+a.botao-curso:hover {
     background-color: #331529;
+}
+
+a.botao-curso > span {
+    font-weight: bolder;
+    font-size: 0.85rem;
+
+    padding-left: 4px;
+    transition: transform 0.2s ease;
+}
+
+a.botao-curso:hover > span {   
+    transform: translateX(4px);
 }
 
 /*  SECTION CURSO PRESENCIAL    */
