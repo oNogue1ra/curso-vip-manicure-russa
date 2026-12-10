@@ -7,10 +7,16 @@
     --rosa: #FF94DB;
     --lilas: #d3c5f4;
     --ameixa: #663F59;
+    --ameixa-rosada: #6e2458; 
     --vinho: #331529;
+    --vinho-claro: #431133;
     --fundo: #FFF8FC;
     --rosa-claro: #f2d9eb;
     --fundo-claro: #fbf3f8;
+    --pink-suave: #CC69B1;
+    --titulo-3: #CC69B1;
+    --botao-cima: #670e63;
+    --botao1: #7c3464;
 }
 
 /* CONFIGURAÇÕES GERAIS */
@@ -146,7 +152,7 @@ button#botao-cursos {
 }
 
 #botao-cursos:hover {
-    color: #CC69B1;
+    color: var(--pink-suave);
 }
 
 #submenu-cursos.aberto {
@@ -217,7 +223,7 @@ div#titulos-hero > p {
     text-align: center;
     padding: 0px 10px;
     font-size: 17px;
-    font-weight: 350;
+    font-weight: 400;
     margin: 20px auto;
     color: var(--ameixa);
 }
@@ -233,7 +239,7 @@ div#botao-hero {
 
 
 a#botao-hero {
-    background-color: var(--ameixa);
+    background-color: var(--botao1);
     color: white;
     text-decoration: none;
     cursor: pointer;
@@ -257,7 +263,7 @@ a#botao-hero {
 }
 
 a#botao-hero:hover {
-    background-color: #7c3464;
+    background-color: var(--botao-cima);
     transform: translateY(-4px);
     box-shadow: 0 6px 14px #33152930;
 }
@@ -403,6 +409,8 @@ div.texto-curso > h3 {
 }
 
 div.texto-curso > p {
+    width: 80%;
+
     flex: 1;
     font-size: clamp( 0.9em, 2.5vw, 1.5rem);
     line-height: 1.5;
@@ -456,13 +464,13 @@ a.botao-curso {
     font-size: clamp( 0.8em, 1.5vw, 1.5rem);
     text-decoration: none;
 
-    background-color: #7c3464;
+    background-color: var(--botao1);
     color: #FFFFFF;
 
     transition: transform 0.25s ease, color 0.4s ease;
 }
 a.botao-curso:hover {
-    background-color: #670e63;
+    background-color: var(--botao-cima);
     transform: translateY(-4px);
 }
 
@@ -500,7 +508,7 @@ div#texto-presencial {
 
 div#texto-presencial > h3 {
     color: var(--pink);
-    font-weight: 300;
+    font-weight: 400;
     text-align: center;
     margin-top: 30px;
 }

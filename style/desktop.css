@@ -1,17 +1,5 @@
 @charset "UTF-8";
-
-/* CORES DO SITE */
-:root {
-    --pink: rgb(164, 14, 142);
-    --rosa: #FF94DB;
-    --lilas: #d3c5f4;
-    --ameixa: #663F59;
-    --vinho: #331529;
-    --fundo: #FFF8FC;
-    --rosa-claro: #f2d9eb;
-    --fundo-claro: #fbf3f8;
-}
-
+    
 /* CONFIGURAÇÕES GERAIS */
 * {
     margin: 0;
@@ -177,7 +165,6 @@ div#botao-hero {
 }
 
 a#botao-hero {
-    background-color: var(--ameixa);
     color: white;
         
     width: fit-content;
@@ -294,4 +281,74 @@ a.botao-curso {
     margin-top: clamp(10px, 1.875vw, 30px);
     margin-bottom: clamp(5px, 0.625vw, 10px);
 }
+
+/*  SECTION CURSO PRESENCIAL    */
+
+section#curso-presencial {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-areas: 
+    "video texto"
+    "video botao";
+
+    align-items: center;
+    gap: 20px;    
+}
+
+/*  TIPOGRAFIA   */
+
+div#texto-presencial {
+    grid-area: texto;
+}
+
+div#texto-presencial > h3 {
+}
+
+div#texto-presencial > h2 {
+
+}
+
+div#texto-presencial > p {
+
+}
+
+/*  VIDEO   */
+
+div#video-presencial {
+    grid-area: video;
+}
+
+div#video-presencial > video {
+}
+
+/*     BOTÃO PRESENCIAL     */
+
+div#botao-presencial {
+    grid-area: botao;
+    max-width: none;
+    margin: 0;
+}
+
+a.botao {
+}
+
+a.botao:hover {
+}
+
+a.botao span {
+    
+}
+
+a.botao:hover span {
+}
+
+
+
+display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: space-between;
+
+
+
 
