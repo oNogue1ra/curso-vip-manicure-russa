@@ -235,15 +235,17 @@ div#botao-hero {
 a#botao-hero {
     background-color: var(--ameixa);
     color: white;
-    width: 100%;
-    height: 44px;
-    gap: 8px;
     text-decoration: none;
-    
-    margin: 0 auto;
-    border-radius: 8px;
     cursor: pointer;
 
+    font-size: clamp(.9rem, 1.4vw, 1.4rem);
+    width: fit-content;
+    height: 44px;
+    padding: 0 20px;
+    margin: 0 auto;
+    border-radius: 25px;
+
+    gap: 8px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -397,13 +399,14 @@ div.texto-curso > h3 {
 
     font-size: clamp( 1.2em, 2.5vw, 2.5rem);
     margin: 8px 0;
-    color: var(--vinho);
+    color: #660e67;
 }
 
 div.texto-curso > p {
     flex: 1;
     font-size: clamp( 0.9em, 2.5vw, 1.5rem);
     line-height: 1.5;
+    font-weight: bold;
 
     margin: 0;
     color: var(--ameixa);
@@ -441,27 +444,33 @@ a.botao-curso:hover > span {
 
 
 a.botao-curso {
+    display: inline-flex;
+    align-self: flex-start;
+
     margin-top: 10px;
     margin-bottom: 10px;
-    /* margin-top: auto; */
+    padding: 10px 12px;
+    border-radius: 40px;    
 
-    font-weight: 550;
-    font-size: 0.85rem;
+    font-weight: 500;
+    font-size: clamp( 0.8em, 1.5vw, 1.5rem);
     text-decoration: none;
 
-    padding: 10px 12px;
-    background-color: #663F59;
+    background-color: #7c3464;
     color: #FFFFFF;
-    border-radius: 40px
-}
 
+    transition: transform 0.25s ease, color 0.4s ease;
+}
 a.botao-curso:hover {
-    background-color: #331529;
+    background-color: #670e63;
+    transform: translateY(-4px);
 }
 
 a.botao-curso > span {
     font-weight: bolder;
-    font-size: 0.85rem;
+    font-size: clamp( 0.8em, 1.5vw, 1.5rem);
+
+    justify-content: center;
 
     padding-left: 4px;
     transition: transform 0.2s ease;

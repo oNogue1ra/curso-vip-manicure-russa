@@ -179,14 +179,17 @@ div#botao-hero {
 a#botao-hero {
     background-color: var(--ameixa);
     color: white;
+        
+    width: fit-content;
+    padding: 0 20px;
+    margin: 0;
+    cursor: pointer;
 
     text-align: center;
     text-decoration: none;
-    
-    cursor: pointer;
-
-    display: flex;
+    align-self: flex-start;
     justify-content: center;
+    display: flex;
 
     transition:
         transform 0.25s ease,
@@ -286,7 +289,7 @@ div.texto-curso > p {
 }
 
 a.botao-curso {
-    font-size: clamp( 0.8em, 1.2vw, 1.2rem);
+    /* font-size: clamp( 0.8em, 1.2vw, 1.2rem); */
     font-weight: normal;
     margin-top: clamp(10px, 1.875vw, 30px);
     margin-bottom: clamp(5px, 0.625vw, 10px);
