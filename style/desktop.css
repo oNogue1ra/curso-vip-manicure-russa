@@ -127,7 +127,7 @@ div#titulos-hero {
 }
 
 
- div#titulos-hero > h2 {
+ div#titulos-hero > h3 {
     font-weight: 500;
     font-size: clamp( 15px, 1.7vw, 1.7rem);
     line-height: 2;
@@ -137,7 +137,7 @@ div#titulos-hero {
     margin-bottom: 30px;
 }
 
-div#titulos-hero > h1 {
+div#titulos-hero > h2 {
     font-size: clamp(1.2rem, 3vw, 3rem);
     line-height: 1.1;
     max-width: 94%;
@@ -287,18 +287,27 @@ a.botao-curso {
 section#curso-presencial {
     display: grid;
     grid-template-columns: 1fr 1fr;
-    grid-template-areas: 
-    "video texto"
-    "video botao";
-
+    grid-template-areas: "video conteudo";
     align-items: center;
-    gap: 20px;    
+    gap: 40px;    
+}
+
+/*  CONTEÚDO PRESENCIAL  */
+
+div.conteudo-presencial {
+    grid-area: conteudo;
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 25px;
 }
 
 /*  TIPOGRAFIA   */
 
+
 div#texto-presencial {
-    grid-area: texto;
+    width: 100%;
 }
 
 div#texto-presencial > h3 {
@@ -316,6 +325,8 @@ div#texto-presencial > p {
 
 div#video-presencial {
     grid-area: video;
+    
+    width: 100%;
 }
 
 div#video-presencial > video {
@@ -324,10 +335,9 @@ div#video-presencial > video {
 /*     BOTÃO PRESENCIAL     */
 
 div#botao-presencial {
-    grid-area: botao;
-    max-width: none;
-    margin: 0;
+    margin: 0 auto;
 }
+
 
 a.botao {
 }
@@ -342,12 +352,6 @@ a.botao span {
 a.botao:hover span {
 }
 
-
-
-display: flex;
-    flex-direction: row-reverse;
-    align-items: center;
-    justify-content: space-between;
 
 
 
