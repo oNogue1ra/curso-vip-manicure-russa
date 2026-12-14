@@ -217,7 +217,7 @@ div#titulos-hero > h3 {
 div#titulos-hero > h2 {
     text-align: center;
     font-weight: 700;
-    font-size: 1.5em;
+    font-size: clamp( 0.9em, 2.5vw, 1.5rem);;
     color: var(--vinho);
 }
 
@@ -297,7 +297,7 @@ div#img-hero img {
 section#cursos {
     width: 100%;
     height: auto;
-    padding: 10px;
+    padding: 40px 10px;
     background-color: var(--fundo-claro);
     
 }
@@ -316,7 +316,7 @@ div#titulo-cursos > h2 {
     font-size: clamp( 18px, 2.5vw, 1.9rem);
     
     text-align: center;
-    margin-top: 40px;
+    /* margin-top: 40px; */
 }
 
 div#titulo-cursos > p {
@@ -416,7 +416,7 @@ div.texto-curso > p {
     width: 80%;
 
     flex: 1;
-    font-size: clamp( 0.9em, 2.5vw, 1.5rem);
+    font-size: clamp( 0.9em, 2.2, 1.3rem);
     line-height: 1.5;
     font-weight: bold;
 
@@ -524,12 +524,16 @@ div#texto-presencial {
 div#texto-presencial > h3 {
     color: var(--pink);
     font-weight: 400;
+    font-size: clamp( 1.2em, 2.5vw, 2.5rem);
+
     text-align: center;
     margin-top: 30px;
 }
 
 div#texto-presencial > h2 {
     margin-top: 20px;
+    font-size: clamp( 0.9em, 2.2, 1.3rem);
+
     text-align: center;
     color: var(--vinho);
 }
@@ -537,6 +541,7 @@ div#texto-presencial > h2 {
 div#texto-presencial > p {
     max-width: 450px;
     margin: 20px auto 20px;
+    font-size: clamp( 0.9em, 2.2, 1.3rem);
 
     text-align: center;
     color: var(--ameixa);
