@@ -299,7 +299,7 @@ div#img-hero picture img {
     height: auto;
     display: block;
     object-fit: contain;
-    object-position: top;
+    object-position: center top;
 }
 
 /*        SECTION CURSOS           */
